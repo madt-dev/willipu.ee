@@ -1,11 +1,11 @@
 export const content = {
   et: {
     seo: {
-      title: 'Willipu Karavanipark ja Külalistemaja · Peipsi järv',
+      title: 'Willipu Külalistemaja ja Karavanipark · Talvine majutus Peipsi ääres',
       description:
-        'Karavanipark 24/7 automaatse check-iniga Peipsi järve ääres — 41 kohta haagissuvilatele ja matkaautodele. Toad, kämpingumajad, liivarand ja peosaal.',
+        'Talvine kalapüügihooaeg Peipsil on algamas — soe majutus otse järve kaldal Pusi külas. Toad peamajas, kämpingumajad, saun ja peosaal. Broneeri juba täna.',
       ogDescription:
-        'Karavanipark 24/7 automaatse check-iniga Peipsi järve ääres. Toad, kämpingumajad, liivarand ja peosaal 30-le.',
+        'Talvine kalapüügihooaeg Peipsil on algamas — soe majutus otse järve kaldal. Broneeri oma talvine puhkus juba täna.',
     },
     nav: {
       about: 'Meist',
@@ -14,14 +14,17 @@ export const content = {
       contact: 'Kontakt',
     },
     hero: {
-      eyebrow: 'Peipsi järve kaldal',
-      title: 'Willipu külalistemaja ja karavanipark',
-      subtitle:
-        'Vaikne paik vee ääres — kohtumiseks, puhkuseks ja peoks. Tartumaal, Pusi külas.',
-      cta: 'Broneeri ööbimine karavanipargis',
-      ctaClosed: 'Suletud kuni 31. märtsini 2027',
+      season: 'winter',
+      badge: 'Talvine kalapüügihooaeg on algamas',
+      eyebrow: 'Talv Peipsi järve kaldal',
+      title: 'Päeval jääle, õhtul sooja tuppa',
+      subtitle: 'Peipsi talvine kalapüügihooaeg on kohe algamas. Willipu soe majutus asub otse järve kaldal, Pusi külas — broneeri oma talvine puhkus juba täna, parimad kuupäevad lähevad kiiresti.',
+      cta: 'Broneeri talvine majutus',
       ctaAlt: 'Vaata hindu',
-      ctaNote: 'Tubade ja kämpingute broneerimine emaili teel.',
+      ctaNote: 'Majutuse broneerimine e-posti teel.',
+      mailSubject: 'Talvine majutus Willipus',
+      caravanNote: 'Karavanipark on talvel suletud — avame taas 1. aprillil 2027.',
+      caravanLink: 'Broneeri suveks',
     },
     about: {
       kicker: 'Tere tulemast',
@@ -29,10 +32,10 @@ export const content = {
       body:
         'Willipu asub Tartumaal, Alatskivi vallas, Pusi külas, otse Peipsi järve kaldal. Lähim linn Kallaste jääb 2 km kaugusele, Tartu 50 km ja Tallinn 200 km kaugusele. Pakume majutust nii peamajas kui ka suvemajakestes, ruumi pidudeks ja koolitusteks ning kohta haagissuvilatele.',
       stats: [
-        { value: '41', label: 'haagissuvila kohta' },
         { value: '10', label: 'kohta peamajas' },
         { value: '30', label: 'kohta peosaalis' },
         { value: '16', label: 'kohta kämpingumajades' },
+        { value: '41', label: 'haagissuvila kohta' },
         { value: 'kuni 5', label: 'lisakohta' },
         { value: '🏖', label: 'lapsesõbralik liivarand' },
         { value: '🌿', label: 'suur muruplats väliürituste korraldamiseks' },
@@ -43,6 +46,7 @@ export const content = {
       kicker: 'Mida teha',
       title: 'Tegevused vee ääres',
       items: [
+        { icon: 'fish', title: 'Talvine kalapüük', body: 'Peipsi kuulsad kalaveed algavad otse meie kaldalt.' },
         { icon: 'wave', title: 'Ujumine ja surf', body: 'Liivane rand, sobib ka surfaritele.' },
         { icon: 'ball', title: 'Võrkpall ja mängud', body: 'Õueplatsid ja vabad muruväljakud.' },
         { icon: 'fire', title: 'Lõke ja saun', body: 'Lõkkeplats ning saun seltskonnale.' },
@@ -251,11 +255,11 @@ export const content = {
   },
   en: {
     seo: {
-      title: 'Willipu Caravan Park & Guesthouse · Lake Peipus, Estonia',
+      title: 'Willipu Guesthouse & Caravan Park · Winter stays on Lake Peipus',
       description:
-        '24/7 caravan park with automated check-in on Lake Peipus — 41 pitches for caravans, motorhomes and campervans. Rooms, cottages, sandy beach, banquet hall.',
+        'The winter fishing season on Lake Peipus is about to begin — warm accommodation right on the lakeshore in Pusi village. Rooms, cottages, sauna and banquet hall.',
       ogDescription:
-        '24/7 caravan park with automated check-in on Lake Peipus, Estonia — 41 pitches, plus rooms, cottages and a sandy beach.',
+        'The winter fishing season on Lake Peipus is about to begin — warm accommodation right on the shore. Book your winter stay today.',
     },
     nav: {
       about: 'About',
@@ -264,14 +268,17 @@ export const content = {
       contact: 'Contact',
     },
     hero: {
-      eyebrow: 'On the shore of Lake Peipus',
-      title: 'Willipu Guesthouse and Caravan Park',
-      subtitle:
-        'A quiet place by the water — for gatherings, getaways and good food. In Pusi village, southern Estonia.',
-      cta: 'Book a stay at the caravan park',
-      ctaClosed: 'Closed until 31 March 2027',
+      season: 'winter',
+      badge: 'Winter fishing season is about to begin',
+      eyebrow: 'Winter on Lake Peipus',
+      title: 'On the ice by day, somewhere warm by night',
+      subtitle: 'The winter fishing season on Lake Peipus is just around the corner. Willipu offers warm accommodation right on the lakeshore in Pusi village — book your winter stay today, the best dates go fast.',
+      cta: 'Book your winter stay',
       ctaAlt: 'See pricing',
-      ctaNote: 'Room and cottage bookings by email.',
+      ctaNote: 'Accommodation is booked by email.',
+      mailSubject: 'Winter stay at Willipu',
+      caravanNote: 'The caravan park is closed for winter — reopening 1 April 2027.',
+      caravanLink: 'Book for summer',
     },
     about: {
       kicker: 'Welcome',
@@ -279,10 +286,10 @@ export const content = {
       body:
         'Willipu sits in Tartu county, Alatskivi commune, Pusi village — right on the shore of Lake Peipus. The nearest town Kallaste is 2 km away, Tartu is 50 km, Tallinn 200 km. We offer rooms in the main house, summer cottages, a banquet hall for events and a full caravan park.',
       stats: [
-        { value: '41', label: 'caravan spots' },
         { value: '10', label: 'beds in main house' },
         { value: '30', label: 'seats in banquet hall' },
         { value: '16', label: 'beds in cottages' },
+        { value: '41', label: 'caravan spots' },
         { value: 'up to 5', label: 'extra beds' },
         { value: '🏖', label: 'child-friendly sandy beach' },
         { value: '🌿', label: 'large lawn for outdoor events' },
@@ -293,6 +300,7 @@ export const content = {
       kicker: 'Things to do',
       title: 'Life by the lake',
       items: [
+        { icon: 'fish', title: 'Winter ice fishing', body: 'Lake Peipus’ famous fishing waters start right at our shore.' },
         { icon: 'wave', title: 'Swim and surf', body: 'Sandy beach, also great for windsurfers.' },
         { icon: 'ball', title: 'Volleyball and games', body: 'Outdoor courts and open lawns.' },
         { icon: 'fire', title: 'Bonfire and sauna', body: 'Fire pit and sauna for groups.' },
@@ -501,11 +509,11 @@ export const content = {
   },
   de: {
     seo: {
-      title: 'Willipu Wohnmobilstellplatz & Gästehaus · Peipussee, Estland',
+      title: 'Willipu Gästehaus & Wohnmobilstellplatz · Winterurlaub am Peipussee',
       description:
-        'Wohnmobil- und Wohnwagenstellplatz mit 24/7-Check-in am Peipussee — 41 Stellplätze mit Strom, Wasser und WLAN. Zimmer, Hütten, Sandstrand, Festsaal.',
+        'Die Eisangelsaison am Peipussee beginnt — warme Unterkunft direkt am Seeufer im Dorf Pusi. Zimmer, Hütten, Sauna und Festsaal. Jetzt buchen.',
       ogDescription:
-        'Stellplatz mit 24/7-Check-in direkt am Peipussee in Estland — 41 Plätze, dazu Zimmer, Hütten und Sandstrand.',
+        'Die Eisangelsaison am Peipussee beginnt — warme Unterkunft direkt am Ufer. Buchen Sie Ihren Winteraufenthalt noch heute.',
     },
     nav: {
       about: 'Über uns',
@@ -514,23 +522,27 @@ export const content = {
       contact: 'Kontakt',
     },
     hero: {
-      eyebrow: 'Am Ufer des Peipussees',
-      title: 'Willipu Gästehaus und Campingpark',
-      subtitle: 'Ein ruhiger Ort am Wasser — zum Treffen, Erholen und Feiern. Im Dorf Pusi, Südestland.',
-      cta: 'Stellplatz im Campingpark buchen',
-      ctaClosed: 'Geschlossen bis 31. März 2027',
+      season: 'winter',
+      badge: 'Die Eisangelsaison beginnt',
+      eyebrow: 'Winter am Peipussee',
+      title: 'Tagsüber aufs Eis, abends ins Warme',
+      subtitle: 'Die Winterangelsaison am Peipussee steht vor der Tür. Willipu bietet warme Unterkünfte direkt am Seeufer im Dorf Pusi — buchen Sie Ihren Winteraufenthalt noch heute, die besten Termine sind schnell vergeben.',
+      cta: 'Winterunterkunft buchen',
       ctaAlt: 'Preise ansehen',
-      ctaNote: 'Zimmer- und Hüttenbuchungen per E-Mail.',
+      ctaNote: 'Unterkünfte werden per E-Mail gebucht.',
+      mailSubject: 'Winteraufenthalt in Willipu',
+      caravanNote: 'Der Stellplatz ist im Winter geschlossen — Wiedereröffnung am 1. April 2027.',
+      caravanLink: 'Für den Sommer buchen',
     },
     about: {
       kicker: 'Willkommen',
       title: 'Über 20 Jahre Erfahrung',
       body: 'Willipu liegt im Kreis Tartu, Gemeinde Alatskivi, Dorf Pusi — direkt am Ufer des Peipussees. Die nächste Stadt Kallaste ist 2 km entfernt, Tartu 50 km und Tallinn 200 km. Wir bieten Zimmer im Haupthaus, Sommerhütten, einen Festsaal für Veranstaltungen und einen vollständigen Campingpark.',
       stats: [
-        { value: '41', label: 'Campingstellplätze' },
         { value: '10', label: 'Betten im Haupthaus' },
         { value: '30', label: 'Plätze im Festsaal' },
         { value: '16', label: 'Betten in Hütten' },
+        { value: '41', label: 'Campingstellplätze' },
         { value: 'bis 5', label: 'Zusatzbetten' },
         { value: '🏖', label: 'kinderfreundlicher Sandstrand' },
         { value: '🌿', label: 'großer Rasen für Freiluftveranstaltungen' },
@@ -541,6 +553,7 @@ export const content = {
       kicker: 'Aktivitäten',
       title: 'Freizeitangebote am See',
       items: [
+        { icon: 'fish', title: 'Eisangeln im Winter', body: 'Die berühmten Fischgründe des Peipussees beginnen direkt an unserem Ufer.' },
         { icon: 'wave', title: 'Schwimmen und Surfen', body: 'Sandstrand, ideal auch für Windsurfer.' },
         { icon: 'ball', title: 'Volleyball und Spiele', body: 'Außenplätze und offene Rasenflächen.' },
         { icon: 'fire', title: 'Lagerfeuer und Sauna', body: 'Feuerstelle und Sauna für Gruppen.' },
@@ -748,11 +761,11 @@ export const content = {
   },
   fi: {
     seo: {
-      title: 'Willipu asuntovaunualue ja vierastalo · Peipsijärvi, Viro',
+      title: 'Willipu vierastalo ja asuntovaunualue · Talvimajoitus Peipsijärvellä',
       description:
-        'Asuntovaunu- ja matkailuautoalue 24/7-sisäänkirjautumisella Peipsijärven rannalla — 41 paikkaa: sähkö, vesi ja WiFi. Huoneita, mökkejä, hiekkaranta.',
+        'Peipsijärven pilkkikausi on alkamassa — lämmin majoitus aivan järven rannalla Pusin kylässä. Huoneita, mökkejä, sauna ja juhlasali. Varaa jo tänään.',
       ogDescription:
-        'Asuntovaunualue 24/7-sisäänkirjautumisella Peipsijärven rannalla Virossa — 41 paikkaa, huoneita, mökkejä ja hiekkaranta.',
+        'Peipsijärven pilkkikausi on alkamassa — lämmin majoitus aivan rannalla. Varaa talvilomasi jo tänään.',
     },
     nav: {
       about: 'Meistä',
@@ -761,23 +774,27 @@ export const content = {
       contact: 'Yhteystiedot',
     },
     hero: {
-      eyebrow: 'Peipsijärven rannalla',
-      title: 'Willipu vierastalo ja asuntovaunupuisto',
-      subtitle: 'Rauhallinen paikka veden äärellä — kokoontumisiin, lomailuun ja juhliin. Pusin kylässä, Etelä-Virossa.',
-      cta: 'Varaa paikka asuntovaunupuistosta',
-      ctaClosed: 'Suljettu 31.3.2027 asti',
+      season: 'winter',
+      badge: 'Pilkkikausi on alkamassa',
+      eyebrow: 'Talvi Peipsijärvellä',
+      title: 'Päivällä jäälle, illalla lämpimään',
+      subtitle: 'Peipsijärven talvinen kalastuskausi alkaa pian. Willipun lämmin majoitus on aivan järven rannalla Pusin kylässä — varaa talvimajoituksesi jo tänään, parhaat päivät menevät nopeasti.',
+      cta: 'Varaa talvimajoitus',
       ctaAlt: 'Katso hinnat',
-      ctaNote: 'Huoneiden ja mökkien varaukset sähköpostitse.',
+      ctaNote: 'Majoitus varataan sähköpostitse.',
+      mailSubject: 'Talvimajoitus Willipussa',
+      caravanNote: 'Asuntovaunualue on talvella suljettu — avaamme jälleen 1.4.2027.',
+      caravanLink: 'Varaa kesäksi',
     },
     about: {
       kicker: 'Tervetuloa',
       title: 'Yli 20 vuoden kokemus',
       body: 'Willipu sijaitsee Tarton maakunnassa, Alatskivin kunnassa, Pusin kylässä – suoraan Peipsijärven rannalla. Lähin kaupunki Kallaste on 2 km päässä, Tartu 50 km ja Tallinn 200 km. Tarjoamme huoneita päätalossa, kesämökkejä, juhlatilan tapahtumia varten sekä täyden asuntovaunualueen.',
       stats: [
-        { value: '41', label: 'asuntovaunupaikkaa' },
         { value: '10', label: 'paikkaa päätalossa' },
         { value: '30', label: 'paikkaa juhlatilassa' },
         { value: '16', label: 'paikkaa mökeissä' },
+        { value: '41', label: 'asuntovaunupaikkaa' },
         { value: 'enintään 5', label: 'lisäpaikkaa' },
         { value: '🏖', label: 'lapsiystävällinen hiekkaranta' },
         { value: '🌿', label: 'suuri nurmialue ulkotapahtumia varten' },
@@ -788,6 +805,7 @@ export const content = {
       kicker: 'Aktiviteetit',
       title: 'Tekemistä järven rannalla',
       items: [
+        { icon: 'fish', title: 'Talvinen pilkkiminen', body: 'Peipsijärven kuuluisat kalavedet alkavat suoraan rannastamme.' },
         { icon: 'wave', title: 'Uinti ja surffaus', body: 'Hiekkaranta, sopii myös purjelautailijoille.' },
         { icon: 'ball', title: 'Lentopallo ja pelit', body: 'Ulkokentät ja avoimet nurmikenttät.' },
         { icon: 'fire', title: 'Nuotio ja sauna', body: 'Nuotiopaikka ja sauna ryhmille.' },
@@ -995,11 +1013,11 @@ export const content = {
   },
   lv: {
     seo: {
-      title: 'Willipu kempings un viesu nams · Peipusa ezers, Igaunija',
+      title: 'Willipu viesu nams un kempings · Ziemas atpūta pie Peipusa ezera',
       description:
-        'Kemperu un treileru kempings ar 24/7 reģistrāciju Peipusa ezera krastā — 41 vieta ar elektrību, ūdeni un WiFi. Istabas, namiņi, smilšu pludmale.',
+        'Ziemas makšķerēšanas sezona Peipusa ezerā drīz sāksies — silta naktsmītne pašā ezera krastā Pusi ciemā. Istabas, namiņi, pirts un banketu zāle.',
       ogDescription:
-        'Kempings ar 24/7 reģistrāciju Peipusa ezera krastā Igaunijā — 41 vieta, istabas, namiņi un smilšu pludmale.',
+        'Ziemas makšķerēšanas sezona Peipusa ezerā drīz sāksies — silta naktsmītne pašā krastā. Rezervējiet ziemas atpūtu jau šodien.',
     },
     nav: {
       about: 'Par mums',
@@ -1008,23 +1026,27 @@ export const content = {
       contact: 'Kontakti',
     },
     hero: {
-      eyebrow: 'Pie Peipusa ezera krasta',
-      title: 'Willipu viesu nams un kempings',
-      subtitle: 'Mierīga vieta pie ūdens — tikšanās, atpūtai un svinībām. Pusi ciemā, dienvidaustrumu Igaunijā.',
-      cta: 'Rezervēt vietu kempingā',
-      ctaClosed: 'Slēgts līdz 2027. gada 31. martam',
+      season: 'winter',
+      badge: 'Sākas ziemas makšķerēšanas sezona',
+      eyebrow: 'Ziema pie Peipusa ezera',
+      title: 'Dienā uz ledus, vakarā siltumā',
+      subtitle: 'Ziemas makšķerēšanas sezona Peipusa ezerā drīz sāksies. Willipu siltās naktsmītnes atrodas pašā ezera krastā Pusi ciemā — rezervējiet savu ziemas atpūtu jau šodien, labākie datumi aiziet ātri.',
+      cta: 'Rezervēt ziemas naktsmītni',
       ctaAlt: 'Skatīt cenas',
-      ctaNote: 'Istabu un namiņu rezervācijas pa e-pastu.',
+      ctaNote: 'Naktsmītnes rezervē pa e-pastu.',
+      mailSubject: 'Ziemas naktsmītne Willipu',
+      caravanNote: 'Kempings ziemā ir slēgts — atkal atveram 2027. gada 1. aprīlī.',
+      caravanLink: 'Rezervēt vasarai',
     },
     about: {
       kicker: 'Laipni lūdzam',
       title: 'Vairāk nekā 20 gadu pieredze',
       body: 'Willipu atrodas Tartu novadā, Alatskivi pagastā, Pusi ciemā — tieši pie Peipusa ezera krasta. Tuvākā pilsēta Kallaste ir 2 km attālumā, Tartu — 50 km un Tallina — 200 km. Mēs piedāvājam istabas galvenajā mājā, vasarnamiņus, banketu zāli pasākumiem un pilnvērtīgu kempingu.',
       stats: [
-        { value: '41', label: 'kempinga vietas' },
         { value: '10', label: 'vietas galvenajā mājā' },
         { value: '30', label: 'vietas banketu zālē' },
         { value: '16', label: 'gultas namiņos' },
+        { value: '41', label: 'kempinga vietas' },
         { value: 'līdz 5', label: 'papildu gultas' },
         { value: '🏖', label: 'bērniem draudzīgs smilšu pludmale' },
         { value: '🌿', label: 'liels zālājs āra pasākumiem' },
@@ -1035,6 +1057,7 @@ export const content = {
       kicker: 'Aktivitātes',
       title: 'Atpūtas iespējas pie ezera',
       items: [
+        { icon: 'fish', title: 'Ziemas zemledus makšķerēšana', body: 'Peipusa ezera slavenie zvejas ūdeņi sākas tieši pie mūsu krasta.' },
         { icon: 'wave', title: 'Peldēšana un sērfošana', body: 'Smilšu pludmale, piemērota arī sērfotājiem.' },
         { icon: 'ball', title: 'Volejbols un spēles', body: 'Āra laukumi un brīvas zaļas zonas.' },
         { icon: 'fire', title: 'Ugunskurs un pirts', body: 'Ugunskura vieta un pirts grupām.' },
@@ -1242,11 +1265,11 @@ export const content = {
   },
   lt: {
     seo: {
-      title: 'Willipu kempingas ir svečių namai · Peipaus ežeras, Estija',
+      title: 'Willipu svečių namai ir kempingas · Žiemos poilsis prie Peipaus ežero',
       description:
-        'Kemperių ir karavanų aikštelė su 24/7 registracija prie Peipaus ežero — 41 vieta su elektra, vandeniu ir WiFi. Kambariai, nameliai, paplūdimys.',
+        'Žieminės žūklės sezonas Peipaus ežere tuoj prasidės — šilta nakvynė pačiame ežero krante, Pusi kaime. Kambariai, nameliai, pirtis ir pokylių salė.',
       ogDescription:
-        'Kempingas su 24/7 registracija prie Peipaus ežero Estijoje — 41 vieta, kambariai, nameliai ir smėlio paplūdimys.',
+        'Žieminės žūklės sezonas Peipaus ežere tuoj prasidės — šilta nakvynė pačiame krante. Rezervuokite žiemos poilsį jau šiandien.',
     },
     nav: {
       about: 'Apie mus',
@@ -1255,23 +1278,27 @@ export const content = {
       contact: 'Kontaktai',
     },
     hero: {
-      eyebrow: 'Prie Peipaus ežero kranto',
-      title: 'Willipu svečių namai ir kempingas',
-      subtitle: 'Rami vieta prie vandens — susitikimams, poilsiui ir šventėms. Pusi kaime, pietų Estijoje.',
-      cta: 'Rezervuoti vietą kempinge',
-      ctaClosed: 'Uždaryta iki 2027 m. kovo 31 d.',
+      season: 'winter',
+      badge: 'Prasideda žieminės žūklės sezonas',
+      eyebrow: 'Žiema prie Peipaus ežero',
+      title: 'Dieną – ant ledo, vakare – į šilumą',
+      subtitle: 'Žieminės žūklės sezonas Peipaus ežere netrukus prasidės. Willipu šilta nakvynė – pačiame ežero krante, Pusi kaime. Rezervuokite žiemos poilsį jau šiandien – geriausios datos greitai užimamos.',
+      cta: 'Rezervuoti žiemos nakvynę',
       ctaAlt: 'Žiūrėti kainas',
-      ctaNote: 'Kambarių ir namelio rezervacijos el. paštu.',
+      ctaNote: 'Nakvynė rezervuojama el. paštu.',
+      mailSubject: 'Žiemos nakvynė Willipu',
+      caravanNote: 'Kempingas žiemą uždarytas – vėl atsidarome 2027 m. balandžio 1 d.',
+      caravanLink: 'Rezervuoti vasarai',
     },
     about: {
       kicker: 'Sveiki atvykę',
       title: 'Daugiau nei 20 metų patirtis',
       body: 'Willipu yra Tartu apskrityje, Alatskivi seniūnijoje, Pusi kaime — tiesiai prie Peipaus ežero kranto. Artimiausias miestas Kallaste yra 2 km, Tartu — 50 km, Talinas — 200 km. Siūlome kambarius pagrindiniame name, vasarnamiukus, salę renginiams ir pilnavertį kempingą.',
       stats: [
-        { value: '41', label: 'kempingo vietos' },
         { value: '10', label: 'vietų pagrindiniame name' },
         { value: '30', label: 'vietų banketų salėje' },
         { value: '16', label: 'lovos nameliuose' },
+        { value: '41', label: 'kempingo vietos' },
         { value: 'iki 5', label: 'papildomos lovos' },
         { value: '🏖', label: 'vaikams draugiška smėlio paplūdimys' },
         { value: '🌿', label: 'didelis vejos plotas lauko renginiams' },
@@ -1282,6 +1309,7 @@ export const content = {
       kicker: 'Veikla',
       title: 'Pramogos prie ežero',
       items: [
+        { icon: 'fish', title: 'Žieminė poledinė žūklė', body: 'Garsieji Peipaus ežero žvejybos vandenys prasideda tiesiai prie mūsų kranto.' },
         { icon: 'wave', title: 'Plaukimas ir banglentė', body: 'Smėlio paplūdimys, tinkamas ir banglenčiams.' },
         { icon: 'ball', title: 'Tinklinis ir žaidimai', body: 'Lauko aikštelės ir atviros žolės erdvės.' },
         { icon: 'fire', title: 'Laužas ir pirtis', body: 'Laužavietė ir pirtis grupėms.' },
@@ -1489,11 +1517,11 @@ export const content = {
   },
   ru: {
     seo: {
-      title: 'Willipu кемпинг и гостевой дом · Чудское озеро, Эстония',
+      title: 'Гостевой дом и кемпинг Willipu · Зимний отдых на Чудском озере',
       description:
-        'Кемпинг для автодомов и караванов с регистрацией 24/7 на Чудском озере — 41 место: электричество, вода, душ и WiFi. Номера, коттеджи, пляж.',
+        'Сезон зимней рыбалки на Чудском озере вот-вот начнётся — тёплое жильё прямо на берегу озера в деревне Пуси. Номера, коттеджи, сауна и банкетный зал.',
       ogDescription:
-        'Кемпинг для автодомов с регистрацией 24/7 на берегу Чудского озера — 41 место, номера, коттеджи и песчаный пляж.',
+        'Сезон зимней рыбалки на Чудском озере вот-вот начнётся — тёплое жильё прямо на берегу. Забронируйте зимний отдых уже сегодня.',
     },
     nav: {
       about: 'О нас',
@@ -1502,23 +1530,27 @@ export const content = {
       contact: 'Контакты',
     },
     hero: {
-      eyebrow: 'На берегу Чудского озера',
-      title: 'Гостевой дом и кемпинг Willipu',
-      subtitle: 'Тихое место у воды — для встреч, отдыха и праздников. Тартумаа, деревня Пуси.',
-      cta: 'Забронировать кемпинг',
-      ctaClosed: 'Закрыто до 31 марта 2027 г.',
+      season: 'winter',
+      badge: 'Начинается сезон зимней рыбалки',
+      eyebrow: 'Зима на Чудском озере',
+      title: 'Днём — на лёд, вечером — в тепло',
+      subtitle: 'Сезон зимней рыбалки на Чудском озере вот-вот начнётся. Тёплое жильё Willipu — прямо на берегу озера, в деревне Пуси. Забронируйте зимний отдых уже сегодня: лучшие даты разбирают быстро.',
+      cta: 'Забронировать зимнее проживание',
       ctaAlt: 'Посмотреть цены',
-      ctaNote: 'Бронирование номеров и коттеджей по электронной почте.',
+      ctaNote: 'Проживание бронируется по электронной почте.',
+      mailSubject: 'Зимнее проживание в Willipu',
+      caravanNote: 'Кемпинг для автодомов зимой закрыт — снова откроемся 1 апреля 2027 г.',
+      caravanLink: 'Забронировать на лето',
     },
     about: {
       kicker: 'Добро пожаловать',
       title: 'Более 20 лет опыта',
       body: 'Willipu расположен в Тартумаа, волости Алатскиви, деревне Пуси, прямо на берегу Чудского озера. Ближайший город Каллясте находится в 2 км, Тарту — в 50 км, Таллин — в 200 км. Мы предлагаем номера в главном доме, летние коттеджи, банкетный зал для мероприятий и кемпинг для домов на колёсах.',
       stats: [
-        { value: '41', label: 'мест для кемпинга' },
         { value: '10', label: 'мест в главном доме' },
         { value: '30', label: 'мест в банкетном зале' },
         { value: '16', label: 'мест в коттеджах' },
+        { value: '41', label: 'мест для кемпинга' },
         { value: 'до 5', label: 'дополнительных мест' },
         { value: '🏖', label: 'песчаный пляж для детей' },
         { value: '🌿', label: 'большой газон для мероприятий' },
@@ -1529,6 +1561,7 @@ export const content = {
       kicker: 'Чем заняться',
       title: 'Активности у воды',
       items: [
+        { icon: 'fish', title: 'Зимняя подлёдная рыбалка', body: 'Знаменитые рыбные места Чудского озера начинаются прямо у нашего берега.' },
         { icon: 'wave', title: 'Купание и сёрфинг', body: 'Песчаный пляж, подходит и для сёрфинга.' },
         { icon: 'ball', title: 'Волейбол и игры', body: 'Спортплощадки и открытые травяные поля.' },
         { icon: 'fire', title: 'Костёр и сауна', body: 'Место для костра и сауна для компании.' },

@@ -180,7 +180,7 @@ export default function App() {
         })}
       />
       <main>
-        <Hero t={t.hero} lang={lang} />
+        <Hero t={t.hero} lang={lang} email={t.contact.email} />
         <About t={t.about} />
         <Amenities t={t.amenities} />
         <Pricing t={t.pricing} />
@@ -405,29 +405,78 @@ function Header({ t, lang, chooseLang, scrolled, navOpen, setNavOpen, darkMode, 
   )
 }
 
-function Hero({ t, lang }) {
+function Snowfall() {
+  const flakes = useMemo(() => Array.from({ length: 48 }, (_, i) => ({
+    left: Math.random() * 100,
+    size: 2 + Math.random() * 4,
+    duration: 9 + Math.random() * 12,
+    delay: -Math.random() * 20,
+    drift: (Math.random() - 0.5) * 60,
+    opacity: 0.35 + Math.random() * 0.5,
+    key: i,
+  })), [])
   return (
-    <section id="top" className="hero">
+    <div className="snowfall" aria-hidden>
+      {flakes.map(f => (
+        <span
+          key={f.key}
+          style={{
+            left: `${f.left}%`,
+            width: f.size, height: f.size,
+            opacity: f.opacity,
+            animationDuration: `${f.duration}s`,
+            animationDelay: `${f.delay}s`,
+            '--drift': `${f.drift}px`,
+          }}
+        />
+      ))}
+    </div>
+  )
+}
+
+function Hero({ t, lang, email }) {
+  const winter = t.season === 'winter'
+  const mailHref = `mailto:${email}${t.mailSubject ? `?subject=${encodeURIComponent(t.mailSubject)}` : ''}`
+  return (
+    <section id="top" className={`hero${winter ? ' hero-winter' : ''}`}>
       <div
         className="hero-bg"
         style={{ backgroundImage: `url(${heroImage})` }}
         aria-hidden
       />
       <div className="hero-overlay" aria-hidden />
+      {winter && <Snowfall />}
       <div className="container hero-inner">
+        {t.badge && (
+          <span className="hero-badge">
+            <span className="hero-badge-icon" aria-hidden><Icon name="snow" /></span>
+            {t.badge}
+          </span>
+        )}
         <span className="eyebrow light">{t.eyebrow}</span>
         <h1 className="hero-title">{t.title}</h1>
         <p className="hero-sub">{t.subtitle}</p>
         <div className="hero-cta">
-          <a href={bookingUrl(lang)} target="_blank" rel="noopener noreferrer" className={`btn btn-primary${t.ctaClosed ? ' btn-closed' : ''}`}>
-            <span>{t.cta}</span>
-            {t.ctaClosed && <span className="btn-closed-note">{t.ctaClosed}</span>}
-          </a>
+          {winter ? (
+            <a href={mailHref} className="btn btn-primary">
+              {t.cta} →
+            </a>
+          ) : (
+            <a href={bookingUrl(lang)} target="_blank" rel="noopener noreferrer" className="btn btn-primary">
+              {t.cta}
+            </a>
+          )}
           <a href="#pricing" className="btn btn-ghost">
-            {t.ctaAlt} →
+            {t.ctaAlt}
           </a>
         </div>
         {t.ctaNote && <p className="hero-cta-note">{t.ctaNote}</p>}
+        {t.caravanNote && (
+          <p className="hero-caravan-note">
+            {t.caravanNote}{' '}
+            <a href={bookingUrl(lang)} target="_blank" rel="noopener noreferrer">{t.caravanLink} ↗</a>
+          </p>
+        )}
       </div>
       <a href="#about" className="hero-scroll" aria-label="Scroll to content">
         <span />

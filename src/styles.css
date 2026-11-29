@@ -515,24 +515,91 @@ p { margin: 0 0 1rem; color: var(--ink-soft); }
 [data-theme="dark"] .eyebrow.light { color: rgba(227, 221, 208, 0.65); }
 [data-theme="dark"] .hero-cta .btn-ghost { color: rgba(227, 221, 208, 0.85); }
 
-/* Caravan park closed for the season: greyed-out booking button (link stays active) */
-.hero-cta .btn-primary.btn-closed,
-.hero-cta .btn-primary.btn-closed:hover,
-[data-theme="dark"] .hero-cta .btn-primary.btn-closed,
-[data-theme="dark"] .hero-cta .btn-primary.btn-closed:hover {
-  background: #9a9a96;
-  color: #ecebe7;
-  transform: none;
-  box-shadow: none;
-  flex-direction: column;
-  gap: 0.1rem;
-  line-height: 1.2;
+/* ─── Winter season hero ─────────────────── */
+.hero-winter .hero-bg {
+  filter: saturate(0.25) brightness(1.12) contrast(0.92) hue-rotate(-8deg);
 }
-.btn-closed-note {
-  font-size: 0.78em;
+.hero-winter .hero-overlay {
+  background:
+    linear-gradient(180deg, rgba(28,52,74,0.62) 0%, rgba(120,160,190,0.22) 38%, rgba(14,28,40,0.9) 100%);
+}
+[data-theme="dark"] .hero-winter .hero-overlay {
+  background:
+    linear-gradient(180deg, rgba(8,16,26,0.78) 0%, rgba(20,40,58,0.5) 38%, rgba(6,12,18,0.94) 100%);
+}
+.hero-winter .hero-cta .btn-primary:hover { background: #dcecf7; color: var(--dark); }
+
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1.1rem;
+  padding: 0.45rem 0.95rem 0.45rem 0.55rem;
+  border-radius: 999px;
+  background: rgba(255,255,255,0.16);
+  border: 1px solid rgba(255,255,255,0.35);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  font-size: 0.88rem;
   font-weight: 600;
-  letter-spacing: 0.02em;
+  letter-spacing: 0.01em;
   color: #fff;
+  opacity: 0;
+  animation: heroSlideUp 0.9s cubic-bezier(0.4,0,0.2,1) 0.4s forwards;
+}
+.hero-badge-icon {
+  display: inline-grid;
+  place-items: center;
+  width: 26px; height: 26px;
+  border-radius: 50%;
+  background: #fff;
+  color: #2b5a7a;
+}
+.hero-badge-icon svg { width: 16px; height: 16px; }
+.hero-badge + .eyebrow { display: block; }
+
+.hero-winter .hero-cta-note { margin-top: 0.9rem; }
+.hero-winter .hero-scroll { display: none; }
+.hero-caravan-note {
+  margin: 1.6rem 0 0;
+  padding-top: 0.9rem;
+  border-top: 1px solid rgba(255,255,255,0.18);
+  max-width: 560px;
+  font-size: 0.8rem;
+  color: rgba(255,255,255,0.55);
+  opacity: 0;
+  animation: heroSlideUp 0.9s cubic-bezier(0.4,0,0.2,1) 1.3s forwards;
+}
+.hero-caravan-note a {
+  color: rgba(255,255,255,0.75);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  white-space: nowrap;
+}
+.hero-caravan-note a:hover { color: #fff; }
+
+.snowfall {
+  position: absolute; inset: 0;
+  z-index: 1;
+  overflow: hidden;
+  pointer-events: none;
+}
+.snowfall span {
+  position: absolute;
+  top: -10px;
+  border-radius: 50%;
+  background: #fff;
+  filter: blur(0.4px);
+  animation-name: snowFall;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+@keyframes snowFall {
+  0%   { transform: translate3d(0, -10px, 0); }
+  100% { transform: translate3d(var(--drift, 0), 105vh, 0); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .snowfall { display: none; }
 }
 
 .hero-scroll {

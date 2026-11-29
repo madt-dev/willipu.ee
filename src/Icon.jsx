@@ -1,4 +1,17 @@
 const paths = {
+  fish: (
+    <g fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+      <path d="M3 12c3-4 7-5.5 11-5.5 3 0 5 2.5 6 5.5-1 3-3 5.5-6 5.5-4 0-8-1.5-11-5.5z" />
+      <path d="M3 12l-1.5-3M3 12l-1.5 3" />
+      <circle cx="16" cy="11" r="0.8" fill="currentColor" stroke="none" />
+    </g>
+  ),
+  snow: (
+    <g fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round">
+      <path d="M12 2v20M3.3 7l17.4 10M3.3 17l17.4-10" />
+      <path d="M9.5 3.5L12 6l2.5-2.5M9.5 20.5L12 18l2.5 2.5" />
+    </g>
+  ),
   wave: (
     <path
       d="M3 14c3 0 3-3 6-3s3 3 6 3 3-3 6-3 3 3 6 3M3 19c3 0 3-3 6-3s3 3 6 3 3-3 6-3 3 3 6 3"
