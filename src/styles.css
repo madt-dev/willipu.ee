@@ -100,9 +100,9 @@ img { max-width: 100%; display: block; }
 a { color: inherit; text-decoration: none; }
 
 h1, h2, h3 {
-  font-family: 'Fraunces', Georgia, serif;
-  font-weight: 500;
-  letter-spacing: -0.01em;
+  font-family: 'PT Serif', Georgia, serif;
+  font-weight: 400;
+  letter-spacing: -0.005em;
   line-height: 1.1;
   margin: 0 0 0.6rem;
 }
@@ -290,9 +290,9 @@ p { margin: 0 0 1rem; color: var(--ink-soft); }
   display: inline-flex;
   align-items: center;
   gap: 0.6rem;
-  font-family: 'Fraunces', serif;
+  font-family: 'PT Serif', Georgia, serif;
   font-size: 1.4rem;
-  font-weight: 600;
+  font-weight: 700;
   color: var(--ink);
 }
 .site-header:not(.scrolled) .brand { color: #fff; }
@@ -465,9 +465,9 @@ p { margin: 0 0 1rem; color: var(--ink-soft); }
   padding-bottom: 4rem;
 }
 .hero-title {
-  font-size: clamp(2.6rem, 6.5vw, 5.2rem);
-  font-weight: 500;
-  letter-spacing: -0.025em;
+  font-size: clamp(2.4rem, 6vw, 4.6rem);
+  font-weight: 400;
+  letter-spacing: -0.01em;
   margin-bottom: 1.25rem;
   opacity: 0;
   animation: heroSlideUp 0.9s cubic-bezier(0.4,0,0.2,1) 0.6s forwards;
@@ -672,7 +672,7 @@ p { margin: 0 0 1rem; color: var(--ink-soft); }
 }
 .stat-value {
   display: block;
-  font-family: 'Fraunces', serif;
+  font-family: 'PT Serif', Georgia, serif;
   font-size: 2.4rem;
   line-height: 1;
   color: var(--accent);
@@ -922,7 +922,7 @@ p { margin: 0 0 1rem; color: var(--ink-soft); }
   cursor: default;
 }
 .badge24h-title {
-  font-family: 'Fraunces', serif;
+  font-family: 'PT Serif', Georgia, serif;
   font-size: 0.92rem;
   font-weight: 600;
   color: #fff;
