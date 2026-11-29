@@ -118,8 +118,8 @@ export const content = {
             { icon: 'grill', label: 'Grill' },
           ],
           rows: [
-            { item: '2 inimesele', price: '55 € / öö' },
-            { item: '1 inimesele', price: '35 € / öö' },
+            { item: '2 inimesele', price: '60 € / öö' },
+            { item: '1 inimesele', price: '40 € / öö' },
           ],
         },
         {
@@ -140,7 +140,7 @@ export const content = {
             { icon: 'grill', label: 'Grill' },
           ],
           rows: [
-            { item: '3 inimesele', price: '80 € / öö' },
+            { item: '3 inimesele', price: '90 € / öö' },
             { item: '2 inimesele', price: '60 € / öö' },
           ],
         },
@@ -372,8 +372,8 @@ export const content = {
             { icon: 'grill', label: 'BBQ' },
           ],
           rows: [
-            { item: '2 persons', price: '€55 / night' },
-            { item: '1 person', price: '€35 / night' },
+            { item: '2 persons', price: '€60 / night' },
+            { item: '1 person', price: '€40 / night' },
           ],
         },
         {
@@ -394,7 +394,7 @@ export const content = {
             { icon: 'grill', label: 'BBQ' },
           ],
           rows: [
-            { item: '3 persons', price: '€80 / night' },
+            { item: '3 persons', price: '€90 / night' },
             { item: '2 persons', price: '€60 / night' },
           ],
         },
@@ -624,8 +624,8 @@ export const content = {
             { icon: 'grill', label: 'Grill' },
           ],
           rows: [
-            { item: '2 Personen', price: '55 € / Nacht' },
-            { item: '1 Person', price: '35 € / Nacht' },
+            { item: '2 Personen', price: '60 € / Nacht' },
+            { item: '1 Person', price: '40 € / Nacht' },
           ],
         },
         {
@@ -646,7 +646,7 @@ export const content = {
             { icon: 'grill', label: 'Grill' },
           ],
           rows: [
-            { item: '3 Personen', price: '80 € / Nacht' },
+            { item: '3 Personen', price: '90 € / Nacht' },
             { item: '2 Personen', price: '60 € / Nacht' },
           ],
         },
@@ -876,8 +876,8 @@ export const content = {
             { icon: 'grill', label: 'Grilli' },
           ],
           rows: [
-            { item: '2 henkilöä', price: '55 € / yö' },
-            { item: '1 henkilö', price: '35 € / yö' },
+            { item: '2 henkilöä', price: '60 € / yö' },
+            { item: '1 henkilö', price: '40 € / yö' },
           ],
         },
         {
@@ -898,7 +898,7 @@ export const content = {
             { icon: 'grill', label: 'Grilli' },
           ],
           rows: [
-            { item: '3 henkilöä', price: '80 € / yö' },
+            { item: '3 henkilöä', price: '90 € / yö' },
             { item: '2 henkilöä', price: '60 € / yö' },
           ],
         },
@@ -1128,8 +1128,8 @@ export const content = {
             { icon: 'grill', label: 'Grils' },
           ],
           rows: [
-            { item: '2 cilvēkiem', price: '55 € / naktī' },
-            { item: '1 cilvēkam', price: '35 € / naktī' },
+            { item: '2 cilvēkiem', price: '60 € / naktī' },
+            { item: '1 cilvēkam', price: '40 € / naktī' },
           ],
         },
         {
@@ -1150,7 +1150,7 @@ export const content = {
             { icon: 'grill', label: 'Grils' },
           ],
           rows: [
-            { item: '3 cilvēkiem', price: '80 € / naktī' },
+            { item: '3 cilvēkiem', price: '90 € / naktī' },
             { item: '2 cilvēkiem', price: '60 € / naktī' },
           ],
         },
@@ -1380,8 +1380,8 @@ export const content = {
             { icon: 'grill', label: 'Grilis' },
           ],
           rows: [
-            { item: '2 asmenims', price: '55 € / naktis' },
-            { item: '1 asmeniui', price: '35 € / naktis' },
+            { item: '2 asmenims', price: '60 € / naktis' },
+            { item: '1 asmeniui', price: '40 € / naktis' },
           ],
         },
         {
@@ -1402,7 +1402,7 @@ export const content = {
             { icon: 'grill', label: 'Grilis' },
           ],
           rows: [
-            { item: '3 asmenims', price: '80 € / naktis' },
+            { item: '3 asmenims', price: '90 € / naktis' },
             { item: '2 asmenims', price: '60 € / naktis' },
           ],
         },
@@ -1632,8 +1632,8 @@ export const content = {
             { icon: 'grill', label: 'Гриль' },
           ],
           rows: [
-            { item: '2 человека', price: '55 € / ночь' },
-            { item: '1 человек', price: '35 € / ночь' },
+            { item: '2 человека', price: '60 € / ночь' },
+            { item: '1 человек', price: '40 € / ночь' },
           ],
         },
         {
@@ -1654,7 +1654,7 @@ export const content = {
             { icon: 'grill', label: 'Гриль' },
           ],
           rows: [
-            { item: '3 человека', price: '80 € / ночь' },
+            { item: '3 человека', price: '90 € / ночь' },
             { item: '2 человека', price: '60 € / ночь' },
           ],
         },
