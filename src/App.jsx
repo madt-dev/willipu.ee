@@ -455,7 +455,12 @@ function Hero({ t, lang, email }) {
         )}
         <span className="eyebrow light">{t.eyebrow}</span>
         <h1 className="hero-title">{t.title}</h1>
-        <p className="hero-sub">{t.subtitle}</p>
+        <p className="hero-sub">
+          {t.subtitle}
+          {winter && t.iceLink && (
+            <>{' '}<a className="hero-ice-link" href="https://www.politsei.ee/et/jaeaeolud" target="_blank" rel="noopener noreferrer">{t.iceLink} ↗</a></>
+          )}
+        </p>
         <div className="hero-cta">
           {winter ? (
             <a href={mailHref} className="btn btn-primary">

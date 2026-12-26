@@ -480,6 +480,8 @@ p { margin: 0 0 1rem; color: var(--ink-soft); }
   opacity: 0;
   animation: heroSlideUp 0.9s cubic-bezier(0.4,0,0.2,1) 0.85s forwards;
 }
+.hero-ice-link { text-decoration: underline; text-underline-offset: 3px; }
+.hero-ice-link:hover { color: #fff; }
 .hero-cta {
   display: flex; gap: 0.75rem; flex-wrap: wrap;
   opacity: 0;

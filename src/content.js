@@ -3,9 +3,9 @@ export const content = {
     seo: {
       title: 'Willipu Külalistemaja ja Karavanipark · Talvine majutus Peipsi ääres',
       description:
-        'Talvine kalapüügihooaeg Peipsil on algamas — soe majutus otse järve kaldal Pusi külas. Toad peamajas, kämpingumajad, saun ja peosaal. Broneeri juba täna.',
+        'Talvine majutus Peipsi ääres — soe peatuspaik otse järve kaldal Pusi külas. Toad peamajas, kämpingumajad, saun ja peosaal. Broneeri juba täna.',
       ogDescription:
-        'Talvine kalapüügihooaeg Peipsil on algamas — soe majutus otse järve kaldal. Broneeri oma talvine puhkus juba täna.',
+        'Soe talvine majutus otse Peipsi kaldal. Broneeri oma talvine puhkus juba täna.',
     },
     nav: {
       about: 'Meist',
@@ -15,10 +15,11 @@ export const content = {
     },
     hero: {
       season: 'winter',
-      badge: 'Talvine kalapüügihooaeg on algamas',
+      badge: 'Talvine majutus avatud',
       eyebrow: 'Talv Peipsi järve kaldal',
-      title: 'Päeval jääle, õhtul sooja tuppa',
-      subtitle: 'Peipsi talvine kalapüügihooaeg on kohe algamas. Willipu soe majutus asub otse järve kaldal, Pusi külas — broneeri oma talvine puhkus juba täna, parimad kuupäevad lähevad kiiresti.',
+      title: 'Talvepuhkus Peipsi kaldal',
+      subtitle: 'Willipu soe majutus asub otse järve kaldal Pusi külas. Broneeri oma talvine puhkus juba täna.',
+      iceLink: 'Enne jääle minekut kontrolli PPA jääolusid ja piiranguid.',
       cta: 'Broneeri talvine majutus',
       ctaAlt: 'Vaata hindu',
       ctaNote: 'Majutuse broneerimine e-posti teel.',
@@ -257,9 +258,9 @@ export const content = {
     seo: {
       title: 'Willipu Guesthouse & Caravan Park · Winter stays on Lake Peipus',
       description:
-        'The winter fishing season on Lake Peipus is about to begin — warm accommodation right on the lakeshore in Pusi village. Rooms, cottages, sauna and banquet hall.',
+        'Winter accommodation on Lake Peipus — a warm stay right on the lakeshore in Pusi village. Rooms, cottages, sauna and banquet hall.',
       ogDescription:
-        'The winter fishing season on Lake Peipus is about to begin — warm accommodation right on the shore. Book your winter stay today.',
+        'Warm winter accommodation right on Lake Peipus. Book your winter stay today.',
     },
     nav: {
       about: 'About',
@@ -269,10 +270,11 @@ export const content = {
     },
     hero: {
       season: 'winter',
-      badge: 'Winter fishing season is about to begin',
+      badge: 'Winter accommodation open',
       eyebrow: 'Winter on Lake Peipus',
-      title: 'On the ice by day, somewhere warm by night',
-      subtitle: 'The winter fishing season on Lake Peipus is just around the corner. Willipu offers warm accommodation right on the lakeshore in Pusi village — book your winter stay today, the best dates go fast.',
+      title: 'Winter getaway on Lake Peipus',
+      subtitle: 'Willipu offers warm accommodation right on the lakeshore in Pusi village. Book your winter stay today.',
+      iceLink: 'Before going onto the ice, check official ice conditions and restrictions.',
       cta: 'Book your winter stay',
       ctaAlt: 'See pricing',
       ctaNote: 'Accommodation is booked by email.',
@@ -511,9 +513,9 @@ export const content = {
     seo: {
       title: 'Willipu Gästehaus & Wohnmobilstellplatz · Winterurlaub am Peipussee',
       description:
-        'Die Eisangelsaison am Peipussee beginnt — warme Unterkunft direkt am Seeufer im Dorf Pusi. Zimmer, Hütten, Sauna und Festsaal. Jetzt buchen.',
+        'Winterunterkunft am Peipussee — warme Unterkunft direkt am Seeufer im Dorf Pusi. Zimmer, Hütten, Sauna und Festsaal. Jetzt buchen.',
       ogDescription:
-        'Die Eisangelsaison am Peipussee beginnt — warme Unterkunft direkt am Ufer. Buchen Sie Ihren Winteraufenthalt noch heute.',
+        'Warme Winterunterkunft direkt am Peipussee. Buchen Sie Ihren Winteraufenthalt noch heute.',
     },
     nav: {
       about: 'Über uns',
@@ -523,10 +525,11 @@ export const content = {
     },
     hero: {
       season: 'winter',
-      badge: 'Die Eisangelsaison beginnt',
+      badge: 'Winterunterkunft geöffnet',
       eyebrow: 'Winter am Peipussee',
-      title: 'Tagsüber aufs Eis, abends ins Warme',
-      subtitle: 'Die Winterangelsaison am Peipussee steht vor der Tür. Willipu bietet warme Unterkünfte direkt am Seeufer im Dorf Pusi — buchen Sie Ihren Winteraufenthalt noch heute, die besten Termine sind schnell vergeben.',
+      title: 'Winterurlaub am Peipussee',
+      subtitle: 'Willipu bietet warme Unterkünfte direkt am Seeufer im Dorf Pusi. Buchen Sie Ihren Winteraufenthalt noch heute.',
+      iceLink: 'Prüfen Sie vor dem Betreten des Eises die amtlichen Eisbedingungen und Beschränkungen.',
       cta: 'Winterunterkunft buchen',
       ctaAlt: 'Preise ansehen',
       ctaNote: 'Unterkünfte werden per E-Mail gebucht.',
@@ -763,9 +766,9 @@ export const content = {
     seo: {
       title: 'Willipu vierastalo ja asuntovaunualue · Talvimajoitus Peipsijärvellä',
       description:
-        'Peipsijärven pilkkikausi on alkamassa — lämmin majoitus aivan järven rannalla Pusin kylässä. Huoneita, mökkejä, sauna ja juhlasali. Varaa jo tänään.',
+        'Talvimajoitus Peipsijärvellä — lämmin majoitus aivan järven rannalla Pusin kylässä. Huoneita, mökkejä, sauna ja juhlasali. Varaa jo tänään.',
       ogDescription:
-        'Peipsijärven pilkkikausi on alkamassa — lämmin majoitus aivan rannalla. Varaa talvilomasi jo tänään.',
+        'Lämmin talvimajoitus aivan Peipsijärven rannalla. Varaa talvilomasi jo tänään.',
     },
     nav: {
       about: 'Meistä',
@@ -775,10 +778,11 @@ export const content = {
     },
     hero: {
       season: 'winter',
-      badge: 'Pilkkikausi on alkamassa',
+      badge: 'Talvimajoitus avoinna',
       eyebrow: 'Talvi Peipsijärvellä',
-      title: 'Päivällä jäälle, illalla lämpimään',
-      subtitle: 'Peipsijärven talvinen kalastuskausi alkaa pian. Willipun lämmin majoitus on aivan järven rannalla Pusin kylässä — varaa talvimajoituksesi jo tänään, parhaat päivät menevät nopeasti.',
+      title: 'Talviloma Peipsijärven rannalla',
+      subtitle: 'Willipun lämmin majoitus on aivan järven rannalla Pusin kylässä. Varaa talvilomasi jo tänään.',
+      iceLink: 'Tarkista jäätilanne ja viranomaisrajoitukset ennen jäälle menoa.',
       cta: 'Varaa talvimajoitus',
       ctaAlt: 'Katso hinnat',
       ctaNote: 'Majoitus varataan sähköpostitse.',
@@ -1015,9 +1019,9 @@ export const content = {
     seo: {
       title: 'Willipu viesu nams un kempings · Ziemas atpūta pie Peipusa ezera',
       description:
-        'Ziemas makšķerēšanas sezona Peipusa ezerā drīz sāksies — silta naktsmītne pašā ezera krastā Pusi ciemā. Istabas, namiņi, pirts un banketu zāle.',
+        'Ziemas naktsmītnes pie Peipusa ezera — silta atpūta pašā ezera krastā Pusi ciemā. Istabas, namiņi, pirts un banketu zāle.',
       ogDescription:
-        'Ziemas makšķerēšanas sezona Peipusa ezerā drīz sāksies — silta naktsmītne pašā krastā. Rezervējiet ziemas atpūtu jau šodien.',
+        'Silta ziemas naktsmītne pašā Peipusa ezera krastā. Rezervējiet ziemas atpūtu jau šodien.',
     },
     nav: {
       about: 'Par mums',
@@ -1027,10 +1031,11 @@ export const content = {
     },
     hero: {
       season: 'winter',
-      badge: 'Sākas ziemas makšķerēšanas sezona',
+      badge: 'Ziemas naktsmītnes atvērtas',
       eyebrow: 'Ziema pie Peipusa ezera',
-      title: 'Dienā uz ledus, vakarā siltumā',
-      subtitle: 'Ziemas makšķerēšanas sezona Peipusa ezerā drīz sāksies. Willipu siltās naktsmītnes atrodas pašā ezera krastā Pusi ciemā — rezervējiet savu ziemas atpūtu jau šodien, labākie datumi aiziet ātri.',
+      title: 'Ziemas atpūta pie Peipusa ezera',
+      subtitle: 'Willipu siltās naktsmītnes atrodas pašā ezera krastā Pusi ciemā. Rezervējiet savu ziemas atpūtu jau šodien.',
+      iceLink: 'Pirms došanās uz ledus pārbaudiet oficiālo informāciju par ledus stāvokli un ierobežojumiem.',
       cta: 'Rezervēt ziemas naktsmītni',
       ctaAlt: 'Skatīt cenas',
       ctaNote: 'Naktsmītnes rezervē pa e-pastu.',
@@ -1267,9 +1272,9 @@ export const content = {
     seo: {
       title: 'Willipu svečių namai ir kempingas · Žiemos poilsis prie Peipaus ežero',
       description:
-        'Žieminės žūklės sezonas Peipaus ežere tuoj prasidės — šilta nakvynė pačiame ežero krante, Pusi kaime. Kambariai, nameliai, pirtis ir pokylių salė.',
+        'Žiemos nakvynė prie Peipaus ežero — šilta nakvynė pačiame ežero krante, Pusi kaime. Kambariai, nameliai, pirtis ir pokylių salė.',
       ogDescription:
-        'Žieminės žūklės sezonas Peipaus ežere tuoj prasidės — šilta nakvynė pačiame krante. Rezervuokite žiemos poilsį jau šiandien.',
+        'Šilta žiemos nakvynė pačiame Peipaus ežero krante. Rezervuokite žiemos poilsį jau šiandien.',
     },
     nav: {
       about: 'Apie mus',
@@ -1279,10 +1284,11 @@ export const content = {
     },
     hero: {
       season: 'winter',
-      badge: 'Prasideda žieminės žūklės sezonas',
+      badge: 'Žiemos nakvynė jau siūloma',
       eyebrow: 'Žiema prie Peipaus ežero',
-      title: 'Dieną – ant ledo, vakare – į šilumą',
-      subtitle: 'Žieminės žūklės sezonas Peipaus ežere netrukus prasidės. Willipu šilta nakvynė – pačiame ežero krante, Pusi kaime. Rezervuokite žiemos poilsį jau šiandien – geriausios datos greitai užimamos.',
+      title: 'Žiemos poilsis prie Peipaus ežero',
+      subtitle: 'Willipu siūlo šiltą nakvynę pačiame ežero krante, Pusi kaime. Rezervuokite žiemos poilsį jau šiandien.',
+      iceLink: 'Prieš eidami ant ledo patikrinkite oficialią informaciją apie ledo būklę ir apribojimus.',
       cta: 'Rezervuoti žiemos nakvynę',
       ctaAlt: 'Žiūrėti kainas',
       ctaNote: 'Nakvynė rezervuojama el. paštu.',
@@ -1519,9 +1525,9 @@ export const content = {
     seo: {
       title: 'Гостевой дом и кемпинг Willipu · Зимний отдых на Чудском озере',
       description:
-        'Сезон зимней рыбалки на Чудском озере вот-вот начнётся — тёплое жильё прямо на берегу озера в деревне Пуси. Номера, коттеджи, сауна и банкетный зал.',
+        'Зимнее проживание на Чудском озере — тёплое жильё прямо на берегу, в деревне Пуси. Номера, коттеджи, сауна и банкетный зал.',
       ogDescription:
-        'Сезон зимней рыбалки на Чудском озере вот-вот начнётся — тёплое жильё прямо на берегу. Забронируйте зимний отдых уже сегодня.',
+        'Тёплое зимнее жильё прямо на берегу Чудского озера. Забронируйте зимний отдых уже сегодня.',
     },
     nav: {
       about: 'О нас',
@@ -1531,10 +1537,11 @@ export const content = {
     },
     hero: {
       season: 'winter',
-      badge: 'Начинается сезон зимней рыбалки',
+      badge: 'Зимнее проживание доступно',
       eyebrow: 'Зима на Чудском озере',
-      title: 'Днём — на лёд, вечером — в тепло',
-      subtitle: 'Сезон зимней рыбалки на Чудском озере вот-вот начнётся. Тёплое жильё Willipu — прямо на берегу озера, в деревне Пуси. Забронируйте зимний отдых уже сегодня: лучшие даты разбирают быстро.',
+      title: 'Зимний отдых на берегу Чудского озера',
+      subtitle: 'Willipu предлагает тёплое жильё прямо на берегу озера в деревне Пуси. Забронируйте зимний отдых уже сегодня.',
+      iceLink: 'Перед выходом на лёд проверьте официальную информацию о ледовой обстановке и ограничениях.',
       cta: 'Забронировать зимнее проживание',
       ctaAlt: 'Посмотреть цены',
       ctaNote: 'Проживание бронируется по электронной почте.',
