@@ -460,6 +460,9 @@ function Hero({ t, lang, email }) {
           {winter && t.iceLink && (
             <>{' '}<a className="hero-ice-link" href="https://www.politsei.ee/et/jaeaeolud" target="_blank" rel="noopener noreferrer">{t.iceLink} ↗</a></>
           )}
+          {winter && t.registrationLink && (
+            <><br /><a className="hero-ice-link" href="https://www.piiriveekogu.ee/" target="_blank" rel="noopener noreferrer">{t.registrationLink} ↗</a></>
+          )}
         </p>
         <div className="hero-cta">
           {winter ? (
