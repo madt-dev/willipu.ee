@@ -5,3 +5,6 @@ dist
 .vite
 __pycache__/
 fonts/
+
+/public/optimized/
+/src/generated-photos.js

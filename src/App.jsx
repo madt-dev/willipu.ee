@@ -1,19 +1,14 @@
 import { useEffect, useRef, useMemo, useState } from 'react'
 import { content, heroImage } from './content.js'
 import { Icon } from './Icon.jsx'
-
-const SUPPORTED = ['et', 'en', 'de', 'fi', 'lv', 'lt', 'ru']
+import { photoVariants } from './generated-photos.js'
+import { localePath, pathLanguage } from './locales.js'
+import { seasonalContent, REOPEN_AT } from './season.js'
 
 // Languages supported by the booking system at willipu.pargihaldur.ee
 const BOOKING_LANGS = new Set(['et', 'en', 'de', 'fi', 'lv', 'lt', 'ru'])
 const BOOKING_BASE = 'https://willipu.pargihaldur.ee'
 const bookingUrl = lang => `${BOOKING_BASE}?lang=${BOOKING_LANGS.has(lang) ? lang : 'en'}`
-
-const COUNTRY_LANG = {
-  EE: 'et', LV: 'lv', LT: 'lt', FI: 'fi',
-  DE: 'de', AT: 'de', CH: 'de', LI: 'de',
-  RU: 'ru', BY: 'ru',
-}
 
 const LANGS = [
   { code: 'et', label: 'Eesti' },
@@ -49,14 +44,22 @@ function SunIcon() {
   )
 }
 
-export default function App() {
-  const [lang, setLangState] = useState(() => {
-    const saved = typeof window !== 'undefined' && localStorage.getItem('willipu_lang')
-    return SUPPORTED.includes(saved) ? saved : 'et'
-  })
+export default function App({ initialLang = 'et' }) {
+  const [lang, setLangState] = useState(initialLang)
+  const [now, setNow] = useState(Date.now)
+  useEffect(() => {
+    const until = REOPEN_AT - Date.now();
+    if (until <= 0) return;
+    const timer = setInterval(() => setNow(Date.now()), 60000);
+    return () => clearInterval(timer);
+  }, [])
+  useEffect(() => {
+    const onPop = () => setLangState(pathLanguage(location.pathname));
+    window.addEventListener('popstate', onPop);
+    return () => window.removeEventListener('popstate', onPop);
+  }, [])
   const [darkMode, setDarkMode] = useState(() => {
-    const stored = typeof window !== 'undefined' && localStorage.getItem('willipu_theme')
-    return stored === 'dark'
+    try { return localStorage.getItem('willipu_theme') === 'dark' } catch { return false }
   })
   const [consent, setConsent] = useState(() => {
     try {
@@ -76,7 +79,8 @@ export default function App() {
   const [scrolled, setScrolled] = useState(false)
 
   const chooseLang = (code) => {
-    localStorage.setItem('willipu_lang', code)
+    try { localStorage.setItem('willipu_lang', code) } catch {}
+    if (code !== lang) history.pushState(null, '', localePath(code) + location.search + location.hash)
     setLangState(code)
   }
 
@@ -90,7 +94,7 @@ export default function App() {
 
 
   useEffect(() => {
-    const t = content[lang]
+    const t = seasonalContent(content, lang, now)
     document.title = t.seo.title
     const setMeta = (selector, value) => {
       const el = document.querySelector(selector)
@@ -101,22 +105,9 @@ export default function App() {
     setMeta('meta[property="og:description"]', t.seo.ogDescription)
     setMeta('meta[name="twitter:title"]', t.seo.title)
     setMeta('meta[name="twitter:description"]', t.seo.ogDescription)
-  }, [lang])
-
-  useEffect(() => {
-    if (localStorage.getItem('willipu_lang')) return
-    const ctrl = new AbortController()
-    const timer = setTimeout(() => ctrl.abort(), 3000)
-    fetch('https://ipapi.co/json/', { signal: ctrl.signal })
-      .then(r => r.json())
-      .then(({ country_code }) => {
-        const detected = COUNTRY_LANG[country_code]
-        if (detected) setLangState(detected)
-      })
-      .catch(() => {})
-      .finally(() => clearTimeout(timer))
-    return () => { ctrl.abort(); clearTimeout(timer) }
-  }, [])
+    setMeta('meta[property="og:url"]', `https://willipu.ee${localePath(lang)}`)
+    document.querySelector('link[rel=canonical]')?.setAttribute('href', `https://willipu.ee${localePath(lang)}`)
+  }, [lang, now])
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 40)
@@ -161,7 +152,18 @@ export default function App() {
     }
   }, [])
 
-  const t = useMemo(() => content[lang], [lang])
+  useEffect(() => {
+    if (consent !== 'granted') return
+    const track = e => {
+      const a = e.target.closest?.('a[href]'); if (!a) return
+      const href = a.getAttribute('href') || ''
+      const event = href.startsWith(BOOKING_BASE) ? 'booking_click' : href.startsWith('tel:') ? 'phone_click' : href.startsWith('mailto:') ? 'email_click' : null
+      if (event && typeof window.gtag === 'function') window.gtag('event', event, { language: lang })
+    }
+    document.addEventListener('click', track)
+    return () => document.removeEventListener('click', track)
+  }, [consent, lang])
+  const t = useMemo(() => seasonalContent(content, lang, now), [lang, now])
 
   return (
     <>
@@ -175,7 +177,7 @@ export default function App() {
         darkMode={darkMode}
         toggleDark={() => setDarkMode(d => {
           const next = !d
-          localStorage.setItem('willipu_theme', next ? 'dark' : 'light')
+          try { localStorage.setItem('willipu_theme', next ? 'dark' : 'light') } catch {}
           return next
         })}
       />
@@ -183,8 +185,8 @@ export default function App() {
         <Hero t={t.hero} lang={lang} email={t.contact.email} />
         <About t={t.about} />
         <Amenities t={t.amenities} />
-        <Pricing t={t.pricing} />
-        <Contact t={t.contact} />
+        <Pricing t={t.pricing} lang={lang} />
+        <Contact t={t.contact} registrationLink={t.hero.season !== 'winter' ? t.hero.registrationLink : null} />
       </main>
       <Footer t={t.footer} cookies={t.cookies} onCookieSettings={() => setConsent(null)} />
       {consent === null && <CookieBanner t={t.cookies} onChoose={chooseConsent} />}
@@ -223,13 +225,13 @@ function LangDropdown({ lang, chooseLang, scrolled }) {
         <ul className="lang-dropdown-menu" role="listbox">
           {LANGS.map(l => (
             <li key={l.code} role="option" aria-selected={lang === l.code}>
-              <button
+              <a href={localePath(l.code)} hreflang={l.code}
                 className={lang === l.code ? 'active' : ''}
-                onClick={() => { chooseLang(l.code); setOpen(false) }}
+                onClick={e => { if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return; e.preventDefault(); chooseLang(l.code); setOpen(false) }}
               >
                 <span className="lang-code">{l.code.toUpperCase()}</span>
                 <span className="lang-name">{l.label}</span>
-              </button>
+              </a>
             </li>
           ))}
         </ul>
@@ -319,7 +321,7 @@ function Header({ t, lang, chooseLang, scrolled, navOpen, setNavOpen, darkMode, 
   return (
     <header className={`site-header ${scrolled ? 'scrolled' : ''}`}>
       <div className="container header-row">
-        <a href="/" className="brand" onClick={e => { e.preventDefault(); location.href = '/' }}>
+        <a href={localePath(lang)} className="brand">
           <span className="brand-mark" aria-hidden>
             <Icon name="wave" />
           </span>
@@ -406,6 +408,18 @@ function Header({ t, lang, chooseLang, scrolled, navOpen, setNavOpen, darkMode, 
 }
 
 function Snowfall() {
+  const ref = useRef(null)
+  const [ready, setReady] = useState(false)
+  const [running, setRunning] = useState(false)
+  useEffect(() => {
+    setReady(true)
+    let inView = false
+    const sync = () => setRunning(inView && !document.hidden)
+    const observer = new IntersectionObserver(([entry]) => { inView = entry.isIntersecting; sync() })
+    observer.observe(ref.current)
+    document.addEventListener('visibilitychange', sync)
+    return () => { observer.disconnect(); document.removeEventListener('visibilitychange', sync) }
+  }, [])
   const flakes = useMemo(() => Array.from({ length: 48 }, (_, i) => ({
     left: Math.random() * 100,
     size: 2 + Math.random() * 4,
@@ -416,8 +430,8 @@ function Snowfall() {
     key: i,
   })), [])
   return (
-    <div className="snowfall" aria-hidden>
-      {flakes.map(f => (
+    <div ref={ref} className={`snowfall${running ? ' running' : ''}`} aria-hidden>
+      {ready && flakes.map(f => (
         <span
           key={f.key}
           style={{
@@ -541,7 +555,7 @@ function Amenities({ t }) {
   )
 }
 
-function CardCarousel({ photos, onOpenLightbox, badgeInfo, infoOpen, onCloseInfo }) {
+function CardCarousel({ photos, onOpenLightbox, badgeInfo, infoOpen, onCloseInfo, lang }) {
   const [idx, setIdx] = useState(0)
   const [slideRendered, setSlideRendered] = useState(false)
   const [slideVisible, setSlideVisible] = useState(false)
@@ -589,7 +603,10 @@ function CardCarousel({ photos, onOpenLightbox, badgeInfo, infoOpen, onCloseInfo
   return (
     <div className="card-carousel" onTouchStart={onTouchStart} onTouchEnd={onTouchEnd}>
       <button className="card-carousel-img-btn" onClick={() => onOpenLightbox(idx)} aria-label="View photo">
-        <img src={photos[idx].url} alt={photos[idx].alt} className="card-carousel-img" loading="lazy" />
+        <img src={photoVariants[photos[idx].url]?.[800] || photos[idx].url}
+          srcSet={photoVariants[photos[idx].url] ? `${photoVariants[photos[idx].url][400]} ${photoVariants[photos[idx].url].widths[400]}w, ${photoVariants[photos[idx].url][800]} ${photoVariants[photos[idx].url].widths[800]}w` : undefined}
+          sizes="(max-width: 700px) 90vw, (max-width: 980px) 45vw, 360px"
+          alt={photos[idx].alt} className="card-carousel-img" loading="lazy" decoding="async" />
       </button>
       {photos.length > 1 && (
         <>
@@ -613,7 +630,7 @@ function CardCarousel({ photos, onOpenLightbox, badgeInfo, infoOpen, onCloseInfo
             <h4 className="badge24h-title">{badgeInfo.title}</h4>
             <p className="badge24h-body">{badgeInfo.body}</p>
             {badgeInfo.linkUrl && (
-              <a href={badgeInfo.linkUrl} target="_blank" rel="noopener noreferrer" className="badge24h-link">
+              <a href={badgeInfo.linkUrl === BOOKING_BASE ? bookingUrl(lang) : badgeInfo.linkUrl} target="_blank" rel="noopener noreferrer" className="badge24h-link">
                 {badgeInfo.linkLabel} ↗
               </a>
             )}
@@ -670,7 +687,7 @@ function Lightbox({ photos, startIndex, onClose }) {
   return (
     <div className="lightbox-backdrop" onClick={onClose}>
       <div className="lightbox" onClick={e => e.stopPropagation()} onTouchStart={onTouchStart} onTouchEnd={onTouchEnd}>
-        <img src={photos[idx].url} alt={photos[idx].alt} className="lightbox-img" onClick={triggerHint} />
+        <img src={photoVariants[photos[idx].url]?.[1600] || photos[idx].url} alt={photos[idx].alt} className="lightbox-img" onClick={triggerHint} />
         {photos.length > 1 && (
           <>
             <button className="lightbox-arrow lightbox-prev" onClick={prev}>‹</button>
@@ -698,7 +715,7 @@ function Lightbox({ photos, startIndex, onClose }) {
   )
 }
 
-function PricingCard({ group, onOpenLightbox }) {
+function PricingCard({ group, onOpenLightbox, lang }) {
   const [activeBadge, setActiveBadge] = useState(null)
 
   return (
@@ -732,6 +749,7 @@ function PricingCard({ group, onOpenLightbox }) {
         <>
           <CardCarousel
             photos={group.photos}
+            lang={lang}
             onOpenLightbox={startIndex => onOpenLightbox({ photos: group.photos, startIndex })}
             badgeInfo={activeBadge}
             infoOpen={!!activeBadge}
@@ -755,7 +773,7 @@ function PricingCard({ group, onOpenLightbox }) {
   )
 }
 
-function Pricing({ t }) {
+function Pricing({ t, lang }) {
   const [lightbox, setLightbox] = useState(null)
 
   return (
@@ -770,6 +788,7 @@ function Pricing({ t }) {
             <PricingCard
               key={group.label}
               group={group}
+              lang={lang}
               onOpenLightbox={({ photos, startIndex }) => setLightbox({ photos, startIndex })}
             />
           ))}
@@ -832,7 +851,7 @@ function NavPicker({ address, onClose }) {
   )
 }
 
-function Contact({ t }) {
+function Contact({ t, registrationLink }) {
   const ref = useRef(null)
   const [consent, setConsent] = useState(() => {
     try {
@@ -892,6 +911,7 @@ function Contact({ t }) {
               <span className="contact-item-value">{t.hours}</span>
             </div>
           </div>
+          {registrationLink && <p className="contact-registration"><a href="https://www.piiriveekogu.ee/" target="_blank" rel="noopener noreferrer">{registrationLink} ↗</a></p>}
           <a className="btn btn-primary contact-cta" href={`mailto:${t.email}`}>
             {t.cta}
           </a>

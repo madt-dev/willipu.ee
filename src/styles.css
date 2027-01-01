@@ -38,7 +38,7 @@
   background: var(--bg-soft);
   box-shadow: 0 16px 40px -8px rgba(0,0,0,0.55);
 }
-[data-theme="dark"] .lang-dropdown-menu li button { color: var(--ink); }
+[data-theme="dark"] .lang-dropdown-menu li a { color: var(--ink); }
 
 [data-theme="dark"] .nav-picker        { background: var(--bg-soft); }
 [data-theme="dark"] .nav-picker-list a { background: var(--bg); color: var(--ink); }
@@ -377,7 +377,7 @@ p { margin: 0 0 1rem; color: var(--ink-soft); }
   min-width: 150px;
   z-index: 200;
 }
-.lang-dropdown-menu li button {
+.lang-dropdown-menu li a {
   display: flex;
   align-items: center;
   gap: 0.65rem;
@@ -392,11 +392,11 @@ p { margin: 0 0 1rem; color: var(--ink-soft); }
   transition: background 0.15s;
   text-align: left;
 }
-.lang-dropdown-menu li button:hover { background: var(--bg-soft); }
-.lang-dropdown-menu li button.active { background: var(--accent); color: #fff; }
+.lang-dropdown-menu li a:hover { background: var(--bg-soft); }
+.lang-dropdown-menu li a.active { background: var(--accent); color: #fff; }
 .lang-code { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.07em; min-width: 2ch; }
 .lang-name { font-size: 0.88rem; color: var(--ink-soft); }
-.lang-dropdown-menu li button.active .lang-name { color: rgba(255,255,255,0.75); }
+.lang-dropdown-menu li a.active .lang-name { color: rgba(255,255,255,0.75); }
 
 .nav-toggle {
   display: none;
@@ -434,11 +434,11 @@ p { margin: 0 0 1rem; color: var(--ink-soft); }
   background-size: cover;
   background-position: center;
   transform: scale(1.08);
-  opacity: 0;
-  animation: heroReveal 1.4s cubic-bezier(0.4,0,0.2,1) forwards;
+  opacity: 1;
+  animation: heroReveal 0.45s cubic-bezier(0.4,0,0.2,1) forwards;
 }
 @keyframes heroReveal {
-  0%   { opacity: 0; transform: scale(1.08); }
+  0%   { opacity: 0.75; transform: scale(1.05); }
   100% { opacity: 1; transform: scale(1.03); }
 }
 .hero-overlay {
@@ -446,15 +446,15 @@ p { margin: 0 0 1rem; color: var(--ink-soft); }
   background:
     linear-gradient(180deg, rgba(20,32,27,0.55) 0%, rgba(20,32,27,0.25) 35%, rgba(20,32,27,0.85) 100%);
   transition: background 0.4s var(--ease);
-  opacity: 0;
-  animation: heroFade 1.6s ease forwards;
+  opacity: 1;
+  animation: heroFade 0.45s ease forwards;
 }
 [data-theme="dark"] .hero-overlay {
   background:
     linear-gradient(180deg, rgba(10,18,14,0.72) 0%, rgba(10,18,14,0.5) 35%, rgba(10,18,14,0.92) 100%);
 }
 @keyframes heroFade {
-  0%   { opacity: 0; }
+  0%   { opacity: 0.75; }
   100% { opacity: 1; }
 }
 .hero-inner {
@@ -469,26 +469,26 @@ p { margin: 0 0 1rem; color: var(--ink-soft); }
   font-weight: 400;
   letter-spacing: -0.01em;
   margin-bottom: 1.25rem;
-  opacity: 0;
-  animation: heroSlideUp 0.9s cubic-bezier(0.4,0,0.2,1) 0.6s forwards;
+  opacity: 1;
+  animation: heroSlideUp 0.35s cubic-bezier(0.4,0,0.2,1) forwards;
 }
 .hero-sub {
   font-size: clamp(1.05rem, 1.6vw, 1.25rem);
   color: rgba(255,255,255,0.88);
   max-width: 560px;
   margin-bottom: 2rem;
-  opacity: 0;
-  animation: heroSlideUp 0.9s cubic-bezier(0.4,0,0.2,1) 0.85s forwards;
+  opacity: 1;
+  animation: heroSlideUp 0.35s cubic-bezier(0.4,0,0.2,1) forwards;
 }
 .hero-ice-link { text-decoration: underline; text-underline-offset: 3px; }
 .hero-ice-link:hover { color: #fff; }
 .hero-cta {
   display: flex; gap: 0.75rem; flex-wrap: wrap;
-  opacity: 0;
-  animation: heroSlideUp 0.9s cubic-bezier(0.4,0,0.2,1) 1.05s forwards;
+  opacity: 1;
+  animation: heroSlideUp 0.35s cubic-bezier(0.4,0,0.2,1) forwards;
 }
 @keyframes heroSlideUp {
-  0%   { opacity: 0; transform: translateY(28px); }
+  0%   { opacity: 0.75; transform: translateY(8px); }
   100% { opacity: 1; transform: translateY(0); }
 }
 .hero-cta-note {
@@ -496,8 +496,8 @@ p { margin: 0 0 1rem; color: var(--ink-soft); }
   align-self: center;
   font-size: 0.82rem;
   color: rgba(255,255,255,0.65);
-  opacity: 0;
-  animation: heroSlideUp 0.9s cubic-bezier(0.4,0,0.2,1) 1.2s forwards;
+  opacity: 1;
+  animation: heroSlideUp 0.35s cubic-bezier(0.4,0,0.2,1) forwards;
 }
 .hero-cta .btn-primary { background: #fff; color: var(--ink); }
 .hero-cta .btn-primary:hover { background: var(--gold); color: var(--dark); }
@@ -546,8 +546,8 @@ p { margin: 0 0 1rem; color: var(--ink-soft); }
   font-weight: 600;
   letter-spacing: 0.01em;
   color: #fff;
-  opacity: 0;
-  animation: heroSlideUp 0.9s cubic-bezier(0.4,0,0.2,1) 0.4s forwards;
+  opacity: 1;
+  animation: heroSlideUp 0.35s cubic-bezier(0.4,0,0.2,1) forwards;
 }
 .hero-badge-icon {
   display: inline-grid;
@@ -569,8 +569,8 @@ p { margin: 0 0 1rem; color: var(--ink-soft); }
   max-width: 560px;
   font-size: 0.8rem;
   color: rgba(255,255,255,0.55);
-  opacity: 0;
-  animation: heroSlideUp 0.9s cubic-bezier(0.4,0,0.2,1) 1.3s forwards;
+  opacity: 1;
+  animation: heroSlideUp 0.35s cubic-bezier(0.4,0,0.2,1) forwards;
 }
 .hero-caravan-note a {
   color: rgba(255,255,255,0.75);
@@ -595,7 +595,9 @@ p { margin: 0 0 1rem; color: var(--ink-soft); }
   animation-name: snowFall;
   animation-timing-function: linear;
   animation-iteration-count: infinite;
+  animation-play-state: paused;
 }
+.snowfall.running span { animation-play-state: running; }
 @keyframes snowFall {
   0%   { transform: translate3d(0, -10px, 0); }
   100% { transform: translate3d(var(--drift, 0), 105vh, 0); }
@@ -1490,6 +1492,7 @@ main {
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
+  .hero-bg, .hero-overlay, .hero-title, .hero-sub, .hero-cta, .hero-cta-note, .hero-badge, .hero-caravan-note, .contact-wrap .contact-head, .contact-wrap .contact-items, .contact-wrap .contact-cta, .contact-wrap .contact-legal, .contact-wrap .partners { opacity: 1; transform: none; }
 }
 
 /* ─── Cookie consent ─────────────────────── */
@@ -1535,3 +1538,6 @@ main {
 .cookie-accept { background: var(--accent); color: #fff; }
 .cookie-btn:hover { filter: brightness(1.08); }
 [data-theme="dark"] .cookie-accept { color: var(--dark); }
+
+.contact-registration { color: rgba(255,255,255,0.85); margin: 0 0 1.2rem; }
+.contact-registration a { text-decoration: underline; text-underline-offset: 3px; }

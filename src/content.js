@@ -32,7 +32,7 @@ export const content = {
       kicker: 'Tere tulemast',
       title: 'Üle 20 aasta kogemusi',
       body:
-        'Willipu asub Tartumaal, Alatskivi vallas, Pusi külas, otse Peipsi järve kaldal. Lähim linn Kallaste jääb 2 km kaugusele, Tartu 50 km ja Tallinn 200 km kaugusele. Pakume majutust nii peamajas kui ka suvemajakestes, ruumi pidudeks ja koolitusteks ning kohta haagissuvilatele.',
+        'Willipu asub Tartumaal, Peipsiääre vallas, Pusi külas, otse Peipsi järve kaldal. Lähim linn Kallaste jääb 2 km kaugusele, Tartu 50 km ja Tallinn 200 km kaugusele. Pakume majutust nii peamajas kui ka suvemajakestes, ruumi pidudeks ja koolitusteks ning kohta haagissuvilatele.',
       stats: [
         { value: '10', label: 'kohta peamajas' },
         { value: '30', label: 'kohta peosaalis' },
@@ -214,7 +214,7 @@ export const content = {
     contact: {
       kicker: 'Kontakt',
       title: 'Tule külla või võta ühendust',
-      address: 'Pusi küla, Alatskivi vald, Tartumaa',
+      address: 'Villipu, Pusi küla, 60217 Peipsiääre vald, Tartumaa',
       mapUrl: 'https://www.google.com/maps/search/?api=1&query=58.64483549867105,27.166508285762042',
       locationLabel: 'Asukoht',
       hoursLabel: 'Lahtiolekuajad',
@@ -288,7 +288,7 @@ export const content = {
       kicker: 'Welcome',
       title: 'Over 20 years of experience',
       body:
-        'Willipu sits in Tartu county, Alatskivi commune, Pusi village — right on the shore of Lake Peipus. The nearest town Kallaste is 2 km away, Tartu is 50 km, Tallinn 200 km. We offer rooms in the main house, summer cottages, a banquet hall for events and a full caravan park.',
+        'Willipu sits in Tartu county, Peipsiääre commune, Pusi village — right on the shore of Lake Peipus. The nearest town Kallaste is 2 km away, Tartu is 50 km, Tallinn 200 km. We offer rooms in the main house, summer cottages, a banquet hall for events and a full caravan park.',
       stats: [
         { value: '10', label: 'beds in main house' },
         { value: '30', label: 'seats in banquet hall' },
@@ -470,7 +470,7 @@ export const content = {
     contact: {
       kicker: 'Contact',
       title: 'Come visit or get in touch',
-      address: 'Pusi village, Alatskivi parish, Tartu county',
+      address: 'Villipu, Pusi küla, 60217 Peipsiääre vald, Tartumaa',
       mapUrl: 'https://www.google.com/maps/search/?api=1&query=58.64483549867105,27.166508285762042',
       locationLabel: 'Location',
       hoursLabel: 'Opening hours',
@@ -543,7 +543,7 @@ export const content = {
     about: {
       kicker: 'Willkommen',
       title: 'Über 20 Jahre Erfahrung',
-      body: 'Willipu liegt im Kreis Tartu, Gemeinde Alatskivi, Dorf Pusi — direkt am Ufer des Peipussees. Die nächste Stadt Kallaste ist 2 km entfernt, Tartu 50 km und Tallinn 200 km. Wir bieten Zimmer im Haupthaus, Sommerhütten, einen Festsaal für Veranstaltungen und einen vollständigen Campingpark.',
+      body: 'Willipu liegt im Kreis Tartu, Gemeinde Peipsiääre, Dorf Pusi — direkt am Ufer des Peipussees. Die nächste Stadt Kallaste ist 2 km entfernt, Tartu 50 km und Tallinn 200 km. Wir bieten Zimmer im Haupthaus, Sommerhütten, einen Festsaal für Veranstaltungen und einen vollständigen Campingpark.',
       stats: [
         { value: '10', label: 'Betten im Haupthaus' },
         { value: '30', label: 'Plätze im Festsaal' },
@@ -724,7 +724,7 @@ export const content = {
     contact: {
       kicker: 'Kontakt',
       title: 'Besuchen Sie uns oder nehmen Sie Kontakt auf',
-      address: 'Dorf Pusi, Gemeinde Alatskivi, Kreis Tartu',
+      address: 'Villipu, Pusi küla, 60217 Peipsiääre vald, Tartumaa',
       mapUrl: 'https://www.google.com/maps/search/?api=1&query=58.64483549867105,27.166508285762042',
       locationLabel: 'Standort',
       hoursLabel: 'Öffnungszeiten',
@@ -797,7 +797,7 @@ export const content = {
     about: {
       kicker: 'Tervetuloa',
       title: 'Yli 20 vuoden kokemus',
-      body: 'Willipu sijaitsee Tarton maakunnassa, Alatskivin kunnassa, Pusin kylässä – suoraan Peipsijärven rannalla. Lähin kaupunki Kallaste on 2 km päässä, Tartu 50 km ja Tallinn 200 km. Tarjoamme huoneita päätalossa, kesämökkejä, juhlatilan tapahtumia varten sekä täyden asuntovaunualueen.',
+      body: 'Willipu sijaitsee Tarton maakunnassa, Peipsiäären kunnassa, Pusin kylässä – suoraan Peipsijärven rannalla. Lähin kaupunki Kallaste on 2 km päässä, Tartu 50 km ja Tallinn 200 km. Tarjoamme huoneita päätalossa, kesämökkejä, juhlatilan tapahtumia varten sekä täyden asuntovaunualueen.',
       stats: [
         { value: '10', label: 'paikkaa päätalossa' },
         { value: '30', label: 'paikkaa juhlatilassa' },
@@ -978,7 +978,7 @@ export const content = {
     contact: {
       kicker: 'Yhteystiedot',
       title: 'Tule vierailulle tai ota yhteyttä',
-      address: 'Pusin kylä, Alatskivin kunta, Tarton maakunta',
+      address: 'Villipu, Pusi küla, 60217 Peipsiääre vald, Tartumaa',
       mapUrl: 'https://www.google.com/maps/search/?api=1&query=58.64483549867105,27.166508285762042',
       locationLabel: 'Sijainti',
       hoursLabel: 'Aukioloajat',
@@ -1051,7 +1051,7 @@ export const content = {
     about: {
       kicker: 'Laipni lūdzam',
       title: 'Vairāk nekā 20 gadu pieredze',
-      body: 'Willipu atrodas Tartu novadā, Alatskivi pagastā, Pusi ciemā — tieši pie Peipusa ezera krasta. Tuvākā pilsēta Kallaste ir 2 km attālumā, Tartu — 50 km un Tallina — 200 km. Mēs piedāvājam istabas galvenajā mājā, vasarnamiņus, banketu zāli pasākumiem un pilnvērtīgu kempingu.',
+      body: 'Willipu atrodas Tartu novadā, Peipsiääre pagastā, Pusi ciemā — tieši pie Peipusa ezera krasta. Tuvākā pilsēta Kallaste ir 2 km attālumā, Tartu — 50 km un Tallina — 200 km. Mēs piedāvājam istabas galvenajā mājā, vasarnamiņus, banketu zāli pasākumiem un pilnvērtīgu kempingu.',
       stats: [
         { value: '10', label: 'vietas galvenajā mājā' },
         { value: '30', label: 'vietas banketu zālē' },
@@ -1232,7 +1232,7 @@ export const content = {
     contact: {
       kicker: 'Kontakti',
       title: 'Apmeklējiet mūs vai sazinieties',
-      address: 'Pusi ciems, Alatskivi pagasts, Tartu novads',
+      address: 'Villipu, Pusi küla, 60217 Peipsiääre vald, Tartumaa',
       mapUrl: 'https://www.google.com/maps/search/?api=1&query=58.64483549867105,27.166508285762042',
       locationLabel: 'Atrašanās vieta',
       hoursLabel: 'Darba laiks',
@@ -1305,7 +1305,7 @@ export const content = {
     about: {
       kicker: 'Sveiki atvykę',
       title: 'Daugiau nei 20 metų patirtis',
-      body: 'Willipu yra Tartu apskrityje, Alatskivi seniūnijoje, Pusi kaime — tiesiai prie Peipaus ežero kranto. Artimiausias miestas Kallaste yra 2 km, Tartu — 50 km, Talinas — 200 km. Siūlome kambarius pagrindiniame name, vasarnamiukus, salę renginiams ir pilnavertį kempingą.',
+      body: 'Willipu yra Tartu apskrityje, Peipsiääre seniūnijoje, Pusi kaime — tiesiai prie Peipaus ežero kranto. Artimiausias miestas Kallaste yra 2 km, Tartu — 50 km, Talinas — 200 km. Siūlome kambarius pagrindiniame name, vasarnamiukus, salę renginiams ir pilnavertį kempingą.',
       stats: [
         { value: '10', label: 'vietų pagrindiniame name' },
         { value: '30', label: 'vietų banketų salėje' },
@@ -1486,7 +1486,7 @@ export const content = {
     contact: {
       kicker: 'Kontaktai',
       title: 'Apsilankykite arba susisiekite',
-      address: 'Pusi kaimas, Alatskivi seniūnija, Tartu apskritis',
+      address: 'Villipu, Pusi küla, 60217 Peipsiääre vald, Tartumaa',
       mapUrl: 'https://www.google.com/maps/search/?api=1&query=58.64483549867105,27.166508285762042',
       locationLabel: 'Vieta',
       hoursLabel: 'Darbo laikas',
@@ -1559,7 +1559,7 @@ export const content = {
     about: {
       kicker: 'Добро пожаловать',
       title: 'Более 20 лет опыта',
-      body: 'Willipu расположен в Тартумаа, волости Алатскиви, деревне Пуси, прямо на берегу Чудского озера. Ближайший город Каллясте находится в 2 км, Тарту — в 50 км, Таллин — в 200 км. Мы предлагаем номера в главном доме, летние коттеджи, банкетный зал для мероприятий и кемпинг для домов на колёсах.',
+      body: 'Willipu расположен в Тартумаа, волости Пейпсиээре, деревне Пуси, прямо на берегу Чудского озера. Ближайший город Каллясте находится в 2 км, Тарту — в 50 км, Таллин — в 200 км. Мы предлагаем номера в главном доме, летние коттеджи, банкетный зал для мероприятий и кемпинг для домов на колёсах.',
       stats: [
         { value: '10', label: 'мест в главном доме' },
         { value: '30', label: 'мест в банкетном зале' },
@@ -1734,7 +1734,7 @@ export const content = {
     contact: {
       kicker: 'Контакты',
       title: 'Приезжайте или свяжитесь с нами',
-      address: 'Деревня Пуси, волость Алатскиви, Тартумаа',
+      address: 'Villipu, Pusi küla, 60217 Peipsiääre vald, Tartumaa',
       mapUrl: 'https://www.google.com/maps/search/?api=1&query=58.64483549867105,27.166508285762042',
       locationLabel: 'Адрес',
       hoursLabel: 'Часы работы',
